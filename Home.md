@@ -22,7 +22,7 @@ Welcome to the vertex-event-lottery wiki!
 ![User Storyboard](https://github.com/user-attachments/assets/1c00f434-5a2f-4cf9-87b7-71fd2131ba8b)
 
 #### Organizer
-![Organizer Storyboard](https://github.com/user-attachments/assets/517c6d0f-9bc4-4698-b47a-a86e1747a07d)
+![Organizer Storyboard](https://github.com/user-attachments/assets/51117851-f3d9-4040-a470-10a39d21bfec)
 
 [Full Resolution PDF of Storyboards](https://github.com/user-attachments/assets/005ced73-14e0-44e0-ad44-a9d1b892b1b9)
 
