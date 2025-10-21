@@ -5,7 +5,7 @@ Welcome to the vertex-event-lottery wiki!
 
 ## Part 2
 * [Product Backlog](https://github.com/orgs/CMPUT301F25vertex/projects/7)
-* User Interface:
+* User Interface:  
 [Figma Link](https://www.figma.com/design/LRuwvLW89kFddfkdw5EW1F/UI-Mockup?node-id=204-12087&t=A0LW2MhPNF2yEpD8-0)
 
 ### Screen Mockups
@@ -24,6 +24,7 @@ Welcome to the vertex-event-lottery wiki!
 ![Organizer Storyboard](https://github.com/user-attachments/assets/51117851-f3d9-4040-a470-10a39d21bfec)
 
 * CRC Cards  
+[Lucidchart Link](https://lucid.app/lucidchart/4e09006a-da44-46af-b091-8869cc9f194e/edit?invitationId=inv_3342d770-0382-4a35-9b16-d3ea4ddb45ac&page=0_0)
 ![CRC Cards](https://github.com/user-attachments/assets/3a90d95a-d262-407a-b4c5-28fdc655a4c9)
 
 [CRC Cards (PDF)](https://github.com/CMPUT301F25vertex/vertex-event-lottery/blob/main/doc/CRC%20cards.pdf)
