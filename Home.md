@@ -27,4 +27,6 @@ Welcome to the vertex-event-lottery wiki!
 [Full Resolution PDF of Storyboards](https://github.com/CMPUT301F25vertex/vertex-event-lottery/blob/main/Storyboard-Mockup.pdf)
 
 * CRC Cards
+![CRC_Cards](<img width="4430" height="4938" alt="CRC cards" src="https://github.com/user-attachments/assets/7bc3f1db-bab9-4d64-9a0f-0589bf01cee3" />)
+
 [CRC Cards](https://github.com/CMPUT301F25vertex/vertex-event-lottery/blob/main/doc/CRC%20cards.pdf)
