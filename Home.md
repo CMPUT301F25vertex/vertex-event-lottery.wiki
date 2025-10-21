@@ -6,11 +6,10 @@ Welcome to the vertex-event-lottery wiki!
 ## Part 2
 * [Product Backlog](https://github.com/orgs/CMPUT301F25vertex/projects/7)
 * User Interface:
+[Figma Link](https://www.figma.com/design/LRuwvLW89kFddfkdw5EW1F/UI-Mockup?node-id=204-12087&t=A0LW2MhPNF2yEpD8-0)
 
 ### Screen Mockups
 ![Screen Mockup](https://github.com/user-attachments/assets/af0a7198-52cf-4e9f-96fc-affaaeae5ee9)
-
-[Full Resolution PDF of App Screens](https://github.com/CMPUT301F25vertex/vertex-event-lottery/blob/main/Screen%20Mockups.pdf)
 
 ### Storyboards
 ![Full Storyboard](https://github.com/user-attachments/assets/b63ce2ef-c73f-4e1f-9e2e-544de1b88a49)
@@ -23,8 +22,6 @@ Welcome to the vertex-event-lottery wiki!
 
 #### Organizer
 ![Organizer Storyboard](https://github.com/user-attachments/assets/51117851-f3d9-4040-a470-10a39d21bfec)
-
-[Full Resolution PDF of Storyboards](https://github.com/user-attachments/assets/005ced73-14e0-44e0-ad44-a9d1b892b1b9)
 
 * CRC Cards  
 ![CRC Cards](https://github.com/user-attachments/assets/3a90d95a-d262-407a-b4c5-28fdc655a4c9)
