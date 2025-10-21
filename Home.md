@@ -6,6 +6,7 @@ Welcome to the vertex-event-lottery wiki!
 ## Part 2
 * [Product Backlog](https://github.com/orgs/CMPUT301F25vertex/projects/7)
 * User Interface:
+### Screen Mockups
 <img width="1702" height="1291" alt="image" src="https://github.com/user-attachments/assets/7442cc4b-e1cb-4fcd-9ebc-a16c5763d633" />
 
 [Full Resolution PDF of App Screens](https://github.com/CMPUT301F25vertex/vertex-event-lottery/blob/main/Screen%20Mockups.pdf)
