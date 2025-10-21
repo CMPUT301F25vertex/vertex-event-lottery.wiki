@@ -8,23 +8,23 @@ Welcome to the vertex-event-lottery wiki!
 * User Interface:
 
 ### Screen Mockups
-![Screen Mockup](https://github.com/user-attachments/assets/a58c09ed-e12f-47ac-9796-e4eab6041062)
+![Screen Mockup](https://github.com/user-attachments/assets/af0a7198-52cf-4e9f-96fc-affaaeae5ee9)
 
 [Full Resolution PDF of App Screens](https://github.com/CMPUT301F25vertex/vertex-event-lottery/blob/main/Screen%20Mockups.pdf)
 
 ### Storyboards
-![Full Storyboard](https://github.com/user-attachments/assets/3d65ce6e-7d0d-42ce-aa86-ad9436233559)
+![Full Storyboard](https://github.com/user-attachments/assets/b63ce2ef-c73f-4e1f-9e2e-544de1b88a49)
 
 #### Admin
-![Admin Storyboard](https://github.com/user-attachments/assets/96a36b82-b354-4995-bd3a-fae440401613)
+![Admin Storyboard](https://github.com/user-attachments/assets/6c384623-d4cd-49ec-82cc-1f584317239b)
 
 #### User
-![User Storyboard](https://github.com/user-attachments/assets/5047c8f1-46bc-4d03-9a78-a711e2d74842)
+![User Storyboard](https://github.com/user-attachments/assets/1c00f434-5a2f-4cf9-87b7-71fd2131ba8b)
 
 #### Organizer
 ![Organizer Storyboard](https://github.com/user-attachments/assets/517c6d0f-9bc4-4698-b47a-a86e1747a07d)
 
-[Full Resolution PDF of Storyboards](https://github.com/CMPUT301F25vertex/vertex-event-lottery/blob/main/Storyboard-Mockup.pdf)
+[Full Resolution PDF of Storyboards](https://github.com/user-attachments/assets/005ced73-14e0-44e0-ad44-a9d1b892b1b9)
 
 * CRC Cards  
 ![CRC Cards](https://github.com/user-attachments/assets/3a90d95a-d262-407a-b4c5-28fdc655a4c9)
