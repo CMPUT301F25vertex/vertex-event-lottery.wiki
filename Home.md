@@ -1,12 +1,9 @@
 Welcome to the vertex-event-lottery wiki!
 
-<details>
-<summary><h1>Part 1</summary>
+## Part 1
 [team.txt](https://github.com/CMPUT301F25vertex/vertex-event-lottery/blob/main/doc/team.txt)
-</details>
 
-<details>
-<summary><h1>Part 2</summary>
+## Part 2
 * [Product Backlog](https://github.com/orgs/CMPUT301F25vertex/projects/7)
 * User Interface:  
 [Figma Link](https://www.figma.com/design/LRuwvLW89kFddfkdw5EW1F/UI-Mockup?node-id=204-12087&t=A0LW2MhPNF2yEpD8-0)
@@ -31,4 +28,3 @@ Welcome to the vertex-event-lottery wiki!
 ![CRC Cards](https://github.com/user-attachments/assets/3a90d95a-d262-407a-b4c5-28fdc655a4c9)
 
 [CRC Cards (PDF)](https://github.com/CMPUT301F25vertex/vertex-event-lottery/blob/main/doc/CRC%20cards.pdf)
-</details>
