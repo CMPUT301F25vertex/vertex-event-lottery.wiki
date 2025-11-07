@@ -14,12 +14,12 @@
 
 | Team Member | Area | User Stories / Tasks | Goals |
 |-------------|------|-------------------|-------|
-| Arsh | Event Details | US 01.01.01 – Entrant joins waiting list<br>US 01.01.02 – Entrant leaves waiting list<br>US 01.05.04 – View total entrants<br>US 01.05.05 – View lottery criteria<br>US 01.06.02 – Sign up from details | Implemented waiting list and signup features |
-| Ben | Create Event | US 02.04.01 – Upload Event Poster<br>US 02.01.04 – Set Registration Period<br>US 02.03.01 – Limit Waiting List Entrants<br>US 02.05.02 – Configure Sampling Count | Worked on event creation functionality |
-| Anant | Profile | US 01.02.02 – Update profile info<br>US 01.02.04 – Delete profile<br>US 01.02.01 – Provide personal info<br>US 01.07.01 – Device identification (no login) | Implemented profile management |
-| Gurbaaz | Event History / Modify Event | US 01.02.03 – View registered events history<br>US 02.04.02 – Update Event Poster | Designed event history and poster update features |
-| Sajid | Notifications / QR Code | US 01.05.02 – Accept invitation<br>US 01.05.03 – Decline invitation<br>US 01.06.01 – View event via QR code<br>US 02.01.01 – Create event & generate QR | Worked on notifications and QR code integration |
-| Ayaad | Homepage / Organizer Waiting List | US 01.01.03 – View available events<br>US 02.02.01 – View entrants on waiting list<br>US 02.06.01 – View chosen entrants | Implemented homepage and organizer tools |
+| Arsh | Event Details | US 01.01.01 – Entrant joins waiting list<br>US 01.01.02 – Entrant leaves waiting list<br>US 01.05.04 – View total entrants<br>US 01.05.05 – View lottery criteria<br>US 01.06.02 – Sign up from details | Implement waiting list and signup features |
+| Ben | Create Event | US 02.04.01 – Upload Event Poster<br>US 02.01.04 – Set Registration Period<br>US 02.03.01 – Limit Waiting List Entrants<br>US 02.05.02 – Configure Sampling Count | Work on event creation functionality |
+| Anant | Profile | US 01.02.02 – Update profile info<br>US 01.02.04 – Delete profile<br>US 01.02.01 – Provide personal info<br>US 01.07.01 – Device identification (no login) | Implement profile management |
+| Gurbaaz | Event History / Modify Event | US 01.02.03 – View registered events history<br>US 02.04.02 – Update Event Poster | Design event history and poster update features |
+| Sajid | Notifications / QR Code | US 01.05.02 – Accept invitation<br>US 01.05.03 – Decline invitation<br>US 01.06.01 – View event via QR code<br>US 02.01.01 – Create event & generate QR | Work on notifications and QR code integration |
+| Ayaad | Homepage / Organizer Waiting List | US 01.01.03 – View available events<br>US 02.02.01 – View entrants on waiting list<br>US 02.06.01 – View chosen entrants | Implement homepage and organizer tools |
 
 ---
 
