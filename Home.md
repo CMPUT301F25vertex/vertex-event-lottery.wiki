@@ -34,7 +34,9 @@ Welcome to the vertex-event-lottery wiki!
 ## Part 3
 ### UML Diagram
 [Lucidchart Link](https://lucid.app/lucidchart/4e09006a-da44-46af-b091-8869cc9f194e/edit?viewport_loc=-4451%2C-8127%2C11113%2C5336%2CR4226yFh~WmT&invitationId=inv_3342d770-0382-4a35-9b16-d3ea4ddb45ac)
-![UML Diagram](https://github.com/user-attachments/assets/18b0e3c2-b159-4c19-8e67-ce1f1c6d62f8)
+![UML Diagram](
+![UML - UML Diagram](https://github.com/user-attachments/assets/86d66faf-e8b0-4ee3-939a-14d2f2f463d9)
+)
 
 ### Screen Mockups
 [Figma Link](https://www.figma.com/design/LRuwvLW89kFddfkdw5EW1F/UI-Mockup?node-id=204-12087&t=A0LW2MhPNF2yEpD8-0)
