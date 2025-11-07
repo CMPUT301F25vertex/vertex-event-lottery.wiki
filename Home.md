@@ -50,7 +50,7 @@ Welcome to the vertex-event-lottery wiki!
 ### Admin
 ![admin](https://github.com/user-attachments/assets/6b2542e5-2d4b-46b0-bbd5-2de8965cb753)
 
-## CRC Cards  
+### CRC Cards  
 [Lucidchart Link](https://lucid.app/lucidchart/4e09006a-da44-46af-b091-8869cc9f194e/edit?invitationId=inv_3342d770-0382-4a35-9b16-d3ea4ddb45ac&page=0_0)
 ![CRC Cards](https://github.com/user-attachments/assets/f05524a4-ae7a-454b-87c0-117baac5d443)
 
