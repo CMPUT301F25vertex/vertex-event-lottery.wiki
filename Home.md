@@ -39,3 +39,11 @@ Welcome to the vertex-event-lottery wiki!
 ### Screen Mockups
 ![screen_mockups](https://github.com/user-attachments/assets/d7d63094-825d-4dd6-9e2d-87d26cc2e971)
 
+### User
+![entrant](https://github.com/user-attachments/assets/6edcabb6-c078-4a01-8962-3a84be359c96)
+
+### Organizer
+![organizer](https://github.com/user-attachments/assets/11b5de9f-dafb-4d67-9d08-63e4aaf7459b)
+
+### Admin
+![admin](https://github.com/user-attachments/assets/6b2542e5-2d4b-46b0-bbd5-2de8965cb753)
