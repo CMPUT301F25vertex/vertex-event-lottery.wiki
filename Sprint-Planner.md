@@ -1,0 +1,44 @@
+# Sprint Planner
+
+## Week 1 (Oct 21 – 28)
+
+**Week 1 Highlights:**
+- Held a meeting to review requirements for Part 3
+- Split issues into groups and assigned them to team members (exact breakdown provided below)
+- Created UML diagrams to discuss implementation
+- Designed the database structure  
+- Developed the theme planner
+- Ahmed completed the majority of the app
+
+**Issue Breakdown by Team Member :**
+
+| Team Member | Area | User Stories / Tasks | Notes |
+|-------------|------|-------------------|-------|
+| Arsh | Event Details | US 01.01.01 – Entrant joins waiting list<br>US 01.01.02 – Entrant leaves waiting list<br>US 01.05.04 – View total entrants<br>US 01.05.05 – View lottery criteria<br>US 01.06.02 – Sign up from details | Implemented waiting list and signup features |
+| Ben | Create Event | US 02.04.01 – Upload Event Poster<br>US 02.01.04 – Set Registration Period<br>US 02.03.01 – Limit Waiting List Entrants<br>US 02.05.02 – Configure Sampling Count | Worked on event creation functionality |
+| Anant | Profile | US 01.02.02 – Update profile info<br>US 01.02.04 – Delete profile<br>US 01.02.01 – Provide personal info<br>US 01.07.01 – Device identification (no login) | Implemented profile management |
+| Gurbaaz | Event History / Modify Event | US 01.02.03 – View registered events history<br>US 02.04.02 – Update Event Poster | Designed event history and poster update features |
+| Sajid | Notifications / QR Code | US 01.05.02 – Accept invitation<br>US 01.05.03 – Decline invitation<br>US 01.06.01 – View event via QR code<br>US 02.01.01 – Create event & generate QR | Worked on notifications and QR code integration |
+| Ayaad | Homepage / Organizer Waiting List | US 01.01.03 – View available events<br>US 02.02.01 – View entrants on waiting list<br>US 02.06.01 – View chosen entrants | Implemented homepage and organizer tools |
+
+---
+
+## Week 2 (Oct 29 – Nov 7) – Issue Breakdown
+
+| Team Member | Tasks / Contributions | Notes |
+|-------------|--------------------|-------|
+| Ben | UI fixes, unit tests, database testing | Ensured stability and polished interface |
+| Gurbaaz | CRC cards | Designed and refined CRC documentation |
+| Ayaad | Figma updates | Updated UI mockups and designs |
+| Anant | UI testing | Tested interface for bugs and usability |
+| Arsh | Documentation & deployments with KDocs | Maintained project documentation and deployment |
+| Sajid | Fixed bugs, assisted team | Helped team members and resolved issues |
+
+
+
+### Entire Team Contributions (Week 2)
+
+- Held team meetings and conducted bug reviews
+- Completed mid-sprint checkpoints
+- Reworked Figma designs, CRC cards, and UML diagrams
+- Finalized the sprint planning document
