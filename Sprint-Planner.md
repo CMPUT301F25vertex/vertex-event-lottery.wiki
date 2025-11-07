@@ -12,7 +12,7 @@
 
 **Issue Breakdown by Team Member :**
 
-| Team Member | Area | User Stories / Tasks | Notes |
+| Team Member | Area | User Stories / Tasks | Goals |
 |-------------|------|-------------------|-------|
 | Arsh | Event Details | US 01.01.01 – Entrant joins waiting list<br>US 01.01.02 – Entrant leaves waiting list<br>US 01.05.04 – View total entrants<br>US 01.05.05 – View lottery criteria<br>US 01.06.02 – Sign up from details | Implemented waiting list and signup features |
 | Ben | Create Event | US 02.04.01 – Upload Event Poster<br>US 02.01.04 – Set Registration Period<br>US 02.03.01 – Limit Waiting List Entrants<br>US 02.05.02 – Configure Sampling Count | Worked on event creation functionality |
