@@ -30,3 +30,6 @@ Welcome to the vertex-event-lottery wiki!
 ![CRC Cards](https://github.com/user-attachments/assets/3a90d95a-d262-407a-b4c5-28fdc655a4c9)
 
 [CRC Cards (PDF)](https://github.com/CMPUT301F25vertex/vertex-event-lottery/blob/main/doc/CRC%20cards.pdf)
+
+## Part 3
+<img width="7912" height="4463" alt="CRC cards - UML Diagram" src="https://github.com/user-attachments/assets/18b0e3c2-b159-4c19-8e67-ce1f1c6d62f8" />
