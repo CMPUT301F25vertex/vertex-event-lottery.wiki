@@ -37,6 +37,8 @@ Welcome to the vertex-event-lottery wiki!
 ![UML Diagram](https://github.com/user-attachments/assets/18b0e3c2-b159-4c19-8e67-ce1f1c6d62f8)
 
 ### Screen Mockups
+[Figma Link](https://www.figma.com/design/LRuwvLW89kFddfkdw5EW1F/UI-Mockup?node-id=204-12087&t=A0LW2MhPNF2yEpD8-0)
+
 ![screen_mockups](https://github.com/user-attachments/assets/d7d63094-825d-4dd6-9e2d-87d26cc2e971)
 
 ### User
