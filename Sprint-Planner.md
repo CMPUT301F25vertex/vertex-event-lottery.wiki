@@ -42,3 +42,25 @@
 - Completed mid-sprint checkpoints
 - Reworked Figma designs, CRC cards, and UML diagrams
 - Finalized the sprint planning document
+
+## Week 3 (Nov 10 – Nov 14) (Reading Week)
+
+| Team Member | Tasks / Contributions | Notes |
+|-------------|--------------------|-------|
+| Ben | UI streamlining | Created UI functions that could be reused in many parts of the app to ensure a streamlined look |
+| Gurbaaz | | |
+| Ayaad | | |
+| Anant | | |
+| Arsh | | |
+| Sajid | | |
+
+## Week 4 (Nov 17 – Nov 21)
+
+| Team Member | Tasks / Contributions | Notes |
+|-------------|--------------------|-------|
+| Ben | Finalized UI streamlining and began work on push notifications | Implemented client portion of push notifications |
+| Gurbaaz | | |
+| Ayaad | | |
+| Anant | | |
+| Arsh | | |
+| Sajid | | |
