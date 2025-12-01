@@ -56,4 +56,18 @@ Welcome to the vertex-event-lottery wiki!
 
 [CRC Cards (PDF)](https://github.com/user-attachments/files/23426304/CRC.Cards.pdf)
 
+## Part 4
+### Screen Mockups
+[Figma Link](https://www.figma.com/design/LRuwvLW89kFddfkdw5EW1F/UI-Mockup?node-id=204-12087&t=A0LW2MhPNF2yEpD8-0)
+
+![Frame 91](https://github.com/user-attachments/assets/6b72f476-3d21-4ecf-95d0-426926075612)
+
+#### User
+![Frame 83](https://github.com/user-attachments/assets/6da61a98-a389-4971-80da-8a0900d7fa75)
+
+#### Organizer
+![Frame 84](https://github.com/user-attachments/assets/cb6688d1-d4b9-4da4-96e0-df0909a33052)
+
+#### Admin
+![Frame 85](https://github.com/user-attachments/assets/873fe94b-d33b-46ac-aebd-4dbbdee00c72)
 
