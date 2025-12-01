@@ -49,7 +49,7 @@
 |-------------|--------------------|-------|
 | Ben | UI streamlining | Created UI functions that could be reused in many parts of the app to ensure a streamlined look |
 | Gurbaaz | | |
-| Ayaad | | |
+| Ayaad | None | None |
 | Anant | | |
 | Arsh | | |
 | Sajid | | |
