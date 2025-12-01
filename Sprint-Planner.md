@@ -64,3 +64,15 @@
 | Anant | | |
 | Arsh | | |
 | Sajid | | |
+
+## Week 5 (Nov 24 – Dec 1)
+
+| Team Member | Tasks / Contributions | Notes |
+|-------------|--------------------|-------|
+| Ben | Implemented front end of notifications, and general bug fixes here and there, updated figma |  |
+| Gurbaaz | | |
+| Ayaad | | |
+| Anant | | |
+| Arsh | | |
+| Sajid | | |
+
