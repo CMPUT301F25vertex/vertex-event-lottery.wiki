@@ -61,7 +61,7 @@
 | Ben | Finalized UI streamlining and began work on push notifications | Implemented client portion of push notifications |
 | Gurbaaz | | |
 | Ayaad | | |
-| Anant | | |
+| Anant | Started working on Export CSV list, View Final Entrants List and Cancel Non-responsive entrants | |
 | Arsh | | |
 | Sajid | | |
 
@@ -72,7 +72,7 @@
 | Ben | Implemented front end of notifications, and general bug fixes here and there, updated figma |  |
 | Gurbaaz | Updated logic for declining invites and implemented replacement draws | |
 | Ayaad | | |
-| Anant | | |
+| Anant | Finished these features: Export CSV list, View Final Entrants List and Cancel Non-responsive entrants| |
 | Arsh | | |
 | Sajid | | |
 
