@@ -70,7 +70,7 @@
 | Team Member | Tasks / Contributions | Notes |
 |-------------|--------------------|-------|
 | Ben | Implemented front end of notifications, and general bug fixes here and there, updated figma |  |
-| Gurbaaz | | |
+| Gurbaaz | Updated logic for declining invites and implemented replacement draws | |
 | Ayaad | | |
 | Anant | | |
 | Arsh | | |
