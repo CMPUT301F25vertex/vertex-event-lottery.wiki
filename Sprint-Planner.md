@@ -73,6 +73,6 @@
 | Gurbaaz | Updated logic for declining invites and implemented replacement draws | |
 | Ayaad | Finished up the interest & availability filtering | |
 | Anant | Finished these features: Export CSV list, View Final Entrants List and Cancel Non-responsive entrants| |
-| Arsh | | |
+| Arsh | Maintained and added Kotlin documentation | |
 | Sajid | | |
 
